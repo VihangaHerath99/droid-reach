@@ -49,7 +49,7 @@ Delete this file only after every item is ticked and the user confirms.
 ## Milestone 4: page (VIEW-001, VIEW-002, VIEW-003, SDK-002, SDK-003, SDK-005, SCR-001, SCR-002, DATA-001, UI-001)
 
 - [x] SCR-002 change: store and test the unlisted screen share, refresh data
-- [ ] Failing browser tests
+- [x] Failing browser tests
 - [ ] `index.html`, `render.js`, `style.css`
 - [ ] Browser tests for the IDs from milestones 2 and 3 that also list UI
 
