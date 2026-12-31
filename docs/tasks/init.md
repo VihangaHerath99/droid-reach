@@ -55,7 +55,7 @@ Delete this file only after every item is ticked and the user confirms.
 
 ## Milestone 5: publishing
 
-- [ ] `update.yml`: monthly and manual update, commit, deploy to Pages
+- [x] `update.yml`: monthly and manual update, commit, deploy to Pages
 - [ ] Add the spec check to CI
 - [ ] User creates the GitHub repository and enables Pages; push only when asked
 - [ ] Manual checks from the test spec
