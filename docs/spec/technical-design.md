@@ -77,5 +77,5 @@ The skill's script, extended to also read test names in Python (`test_SDK_001_..
 
 ## Risks
 - Google's file is not a documented API and no reuse terms were found.
-- StatCounter's CSV links are not a documented API either, and its terms on automated downloads have not been checked. A run makes 84 requests to StatCounter.
+- StatCounter's CSV links are not a documented API either, and no rule on automated downloads was found on its FAQ, About or legal pages (checked 2026-12-31). A run makes 84 requests to StatCounter.
 - GitHub may disable the schedule after 60 days without repository activity.
