@@ -8,7 +8,7 @@
 | UI (pytest-playwright) | the page in a real browser | same |
 | Manual | the real sources and the published site | before first release, and when a source changes |
 
-Setup: `python3 -m venv .venv && .venv/bin/pip install -r requirements-dev.txt && .venv/bin/playwright install chromium`
+Setup: `python3 -m venv .venv && .venv/bin/pip install -r requirements-dev.txt`. Local browser tests use the installed Brave; no browser is downloaded. GitHub Actions installs Playwright's Chromium.
 
 Verify command: `.venv/bin/ruff check . && .venv/bin/pytest && node --test tests/js/`
 
@@ -17,7 +17,7 @@ Every requirement has at least one automated test. No line-coverage percentage.
 
 ## Test data and devices
 - Small saved samples of each source format, including broken ones. Tests never call Google or StatCounter.
-- UI tests serve `site/` locally with sample data, in Chromium, at 360 px and 1280 px widths.
+- UI tests serve `site/` locally with sample data, in Brave (Chromium in GitHub Actions), at 360 px and 1280 px widths.
 
 ## Cases
 Status is empty, `manual` or `pending`.

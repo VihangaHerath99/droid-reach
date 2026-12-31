@@ -30,7 +30,7 @@ Delete this file only after every item is ticked and the user confirms.
 ## Milestone 1: skeleton
 
 - [x] `git init`, `.gitignore` (`.venv/`, caches)
-- [ ] `requirements-dev.txt` with pinned versions; create `.venv` and install
+- [x] `requirements-dev.txt` with pinned versions; create `.venv` and install
 - [ ] Folders, empty page, one smoke test per test level, ruff and pytest settings
 - [ ] CI workflow: venv, lint, tests (spec check is added to CI in the last milestone)
 - [ ] README with setup and verify commands
