@@ -44,7 +44,7 @@ Delete this file only after every item is ticked and the user confirms.
 
 ## Milestone 3: view and coverage logic (VIEW-004, VIEW-005, SDK-001, SDK-004)
 
-- [ ] Failing tests, then `state.js` and `coverage.js`
+- [x] Failing tests, then `state.js` and `coverage.js`
 
 ## Milestone 4: page (VIEW-001, VIEW-002, VIEW-003, SDK-002, SDK-003, SDK-005, SCR-001, SCR-002, DATA-001, UI-001)
 
