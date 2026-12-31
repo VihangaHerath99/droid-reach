@@ -50,8 +50,8 @@ Delete this file only after every item is ticked and the user confirms.
 
 - [x] SCR-002 change: store and test the unlisted screen share, refresh data
 - [x] Failing browser tests
-- [ ] `index.html`, `render.js`, `style.css`
-- [ ] Browser tests for the IDs from milestones 2 and 3 that also list UI
+- [x] `index.html`, `render.js`, `style.css`
+- [x] Browser tests for the IDs from milestones 2 and 3 that also list UI
 
 ## Milestone 5: publishing
 

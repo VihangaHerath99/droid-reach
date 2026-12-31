@@ -1,5 +1,113 @@
+:root {
+  color-scheme: light dark;
+  --surface: #ffffff;
+  --text: #191919;
+  --secondary: #666666;
+  --line: #e2e2e2;
+  --series: #257de0;
+  --muted: #c4c4c4;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface: #191919;
+    --text: #efefef;
+    --secondary: #9c9c9c;
+    --line: #383838;
+    --series: #338ced;
+    --muted: #555555;
+  }
+}
+
 body {
-  margin: 0;
+  margin: 0 auto;
+  max-width: 64rem;
   padding: 1rem;
+  background: var(--surface);
+  color: var(--text);
   font-family: system-ui, sans-serif;
+  line-height: 1.4;
+}
+
+a { color: var(--series); }
+
+#controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 1rem;
+}
+
+select { font: inherit; max-width: 100%; }
+
+fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  display: flex;
+  gap: 0.75rem;
+}
+
+legend { float: left; margin-right: 0.75rem; padding: 0; }
+
+.pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+@media (min-width: 48rem) {
+  .pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.card {
+  min-width: 0;
+  padding: 0 1rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.card h3 { font-size: 1rem; }
+
+.figure { margin: 0; font-size: 3rem; font-weight: 600; }
+
+.note, .source, footer { color: var(--secondary); font-size: 0.875rem; }
+
+table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+
+th, td {
+  padding: 0.25rem 0.5rem 0.25rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  white-space: nowrap;
+}
+
+tbody tr:hover { background: color-mix(in srgb, var(--series) 10%, transparent); }
+
+.share { width: 100%; }
+
+.value {
+  display: inline-block;
+  min-width: 3.5em;
+  font-variant-numeric: tabular-nums;
+}
+
+.track {
+  display: inline-block;
+  width: calc(100% - 4.5em);
+  vertical-align: middle;
+}
+
+.bar {
+  display: block;
+  height: 10px;
+  border-radius: 0 4px 4px 0;
+  background: var(--series);
+}
+
+.bar.muted { background: var(--muted); }
+
+/* On narrow screens the bar goes under its value, so it gets the whole column. */
+@media (max-width: 30rem) {
+  .track { display: block; width: 100%; }
 }

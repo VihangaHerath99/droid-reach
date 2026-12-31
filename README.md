@@ -1,6 +1,6 @@
 # Android Dashboard
 
-Android version share and screen sizes, worldwide and by country, to help choose a `minSdk`. Under construction.
+Android version share and screen sizes, worldwide and by country, to help choose a `minSdk`.
 
 ## Setup
 

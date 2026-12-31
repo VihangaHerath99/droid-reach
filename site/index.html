@@ -9,8 +9,40 @@
 <body>
   <main>
     <h1>Android Dashboard</h1>
-    <p>Under construction.</p>
+    <p class="intro">Android version share and screen sizes, to help choose a <code>minSdk</code>.</p>
+
+    <form id="controls">
+      <label>Country <select id="region" disabled></select></label>
+      <fieldset id="device" disabled>
+        <legend>Device</legend>
+        <label><input type="radio" name="device" value="phone"> Phone</label>
+        <label><input type="radio" name="device" value="tablet"> Tablet</label>
+      </fieldset>
+      <label>minSdk <select id="min-sdk" disabled></select></label>
+    </form>
+    <p id="error" role="alert" hidden></p>
+    <noscript><p>This page needs JavaScript.</p></noscript>
+
+    <h2>Devices covered</h2>
+    <div class="pair" aria-live="polite">
+      <section class="card" data-testid="coverage-statcounter"></section>
+      <section class="card" data-testid="coverage-google"></section>
+    </div>
+
+    <h2>Android versions</h2>
+    <div class="pair">
+      <section class="card" data-testid="versions-statcounter"></section>
+      <section class="card" data-testid="versions-google"></section>
+    </div>
+
+    <h2>Screen sizes</h2>
+    <section class="card" data-testid="screens"></section>
   </main>
+  <footer>
+    <p>StatCounter figures come from <a href="https://gs.statcounter.com/">StatCounter Global Stats</a>, grouped by
+      API level here and used under
+      <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</p>
+  </footer>
   <script type="module" src="js/main.js"></script>
 </body>
 </html>
