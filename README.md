@@ -24,3 +24,13 @@ Python packages go only into `.venv/`. No browser is downloaded locally; without
 ## Documents
 
 Requirements, design and test spec are in `docs/spec/`; open work is in `docs/tasks/`.
+
+## Data
+
+`python3 scripts/update_data.py` rewrites `site/data/`.
+
+- Country and screen data: [StatCounter Global Stats](https://gs.statcounter.com/),
+  [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The files in `site/data/sc/` are adapted from it
+  (versions grouped by API level) and shared under the same licence.
+- Global version data: Google's
+  [distribution file](https://dl.google.com/android/studio/metadata/distributions.json).

@@ -1,0 +1,352 @@
+{
+ "period": "2026-11",
+ "phone": {
+  "versions": [
+   {
+    "version": "17",
+    "api": 37,
+    "share": 34.52
+   },
+   {
+    "version": "16",
+    "api": 36,
+    "share": 23.97
+   },
+   {
+    "version": "15",
+    "api": 35,
+    "share": 10.5
+   },
+   {
+    "version": "14",
+    "api": 34,
+    "share": 8.12
+   },
+   {
+    "version": "13",
+    "api": 33,
+    "share": 9.51
+   },
+   {
+    "version": "12",
+    "api": 31,
+    "share": 5.81
+   },
+   {
+    "version": "11",
+    "api": 30,
+    "share": 3.76
+   },
+   {
+    "version": "10",
+    "api": 29,
+    "share": 2.0
+   },
+   {
+    "version": "9",
+    "api": 28,
+    "share": 0.95
+   },
+   {
+    "version": "8.1",
+    "api": 27,
+    "share": 0.29
+   },
+   {
+    "version": "8",
+    "api": 26,
+    "share": 0.21
+   },
+   {
+    "version": "7.1",
+    "api": 25,
+    "share": 0.08
+   },
+   {
+    "version": "7",
+    "api": 24,
+    "share": 0.11
+   },
+   {
+    "version": "6",
+    "api": 23,
+    "share": 0.06
+   },
+   {
+    "version": "5.1",
+    "api": 22,
+    "share": 0.01
+   },
+   {
+    "version": "5",
+    "api": 21,
+    "share": 0.03
+   }
+  ],
+  "other": 0.05,
+  "screens": [
+   {
+    "size": "414x896",
+    "share": 21.27
+   },
+   {
+    "size": "390x844",
+    "share": 9.53
+   },
+   {
+    "size": "384x832",
+    "share": 8.27
+   },
+   {
+    "size": "375x812",
+    "share": 6.0
+   },
+   {
+    "size": "402x874",
+    "share": 4.41
+   },
+   {
+    "size": "360x780",
+    "share": 4.39
+   },
+   {
+    "size": "393x852",
+    "share": 3.96
+   },
+   {
+    "size": "360x800",
+    "share": 3.2
+   },
+   {
+    "size": "440x956",
+    "share": 2.79
+   },
+   {
+    "size": "375x667",
+    "share": 2.62
+   },
+   {
+    "size": "412x915",
+    "share": 2.49
+   },
+   {
+    "size": "412x892",
+    "share": 2.31
+   },
+   {
+    "size": "430x932",
+    "share": 1.98
+   },
+   {
+    "size": "393x873",
+    "share": 1.91
+   },
+   {
+    "size": "385x854",
+    "share": 1.19
+   },
+   {
+    "size": "384x854",
+    "share": 1.15
+   },
+   {
+    "size": "428x926",
+    "share": 1.05
+   },
+   {
+    "size": "320x568",
+    "share": 1.02
+   },
+   {
+    "size": "320x694",
+    "share": 0.88
+   },
+   {
+    "size": "384x857",
+    "share": 0.85
+   }
+  ]
+ },
+ "tablet": {
+  "versions": [
+   {
+    "version": "17",
+    "api": 37,
+    "share": 0.09
+   },
+   {
+    "version": "16",
+    "api": 36,
+    "share": 17.25
+   },
+   {
+    "version": "15",
+    "api": 35,
+    "share": 4.53
+   },
+   {
+    "version": "14",
+    "api": 34,
+    "share": 12.01
+   },
+   {
+    "version": "13",
+    "api": 33,
+    "share": 3.84
+   },
+   {
+    "version": "12",
+    "api": 31,
+    "share": 2.94
+   },
+   {
+    "version": "11",
+    "api": 30,
+    "share": 25.47
+   },
+   {
+    "version": "10",
+    "api": 29,
+    "share": 1.14
+   },
+   {
+    "version": "9",
+    "api": 28,
+    "share": 24.52
+   },
+   {
+    "version": "8.1",
+    "api": 27,
+    "share": 1.38
+   },
+   {
+    "version": "8",
+    "api": 26,
+    "share": 0.05
+   },
+   {
+    "version": "7.1",
+    "api": 25,
+    "share": 1.85
+   },
+   {
+    "version": "7",
+    "api": 24,
+    "share": 0.54
+   },
+   {
+    "version": "6",
+    "api": 23,
+    "share": 0.22
+   },
+   {
+    "version": "5.1",
+    "api": 22,
+    "share": 3.6
+   },
+   {
+    "version": "5",
+    "api": 21,
+    "share": 0.11
+   },
+   {
+    "version": "4.4",
+    "api": 19,
+    "share": 0.3
+   },
+   {
+    "version": "4.2",
+    "api": 17,
+    "share": 0.02
+   },
+   {
+    "version": "4",
+    "api": 15,
+    "share": 0.1
+   }
+  ],
+  "other": 0.03,
+  "screens": [
+   {
+    "size": "800x1280",
+    "share": 10.78
+   },
+   {
+    "size": "1280x800",
+    "share": 9.95
+   },
+   {
+    "size": "820x1180",
+    "share": 7.77
+   },
+   {
+    "size": "768x1024",
+    "share": 7.02
+   },
+   {
+    "size": "810x1080",
+    "share": 6.27
+   },
+   {
+    "size": "601x962",
+    "share": 4.09
+   },
+   {
+    "size": "1024x1366",
+    "share": 2.62
+   },
+   {
+    "size": "744x1133",
+    "share": 2.44
+   },
+   {
+    "size": "962x601",
+    "share": 2.26
+   },
+   {
+    "size": "960x540",
+    "share": 1.59
+   },
+   {
+    "size": "534x854",
+    "share": 1.5
+   },
+   {
+    "size": "834x1194",
+    "share": 1.23
+   },
+   {
+    "size": "601x1007",
+    "share": 1.14
+   },
+   {
+    "size": "800x1334",
+    "share": 1.01
+   },
+   {
+    "size": "834x1112",
+    "share": 0.99
+   },
+   {
+    "size": "1334x800",
+    "share": 0.96
+   },
+   {
+    "size": "1180x682",
+    "share": 0.89
+   },
+   {
+    "size": "1180x688",
+    "share": 0.89
+   },
+   {
+    "size": "1032x1376",
+    "share": 0.83
+   },
+   {
+    "size": "1205x753",
+    "share": 0.71
+   }
+  ]
+ }
+}
