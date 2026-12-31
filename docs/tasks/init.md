@@ -29,7 +29,7 @@ Delete this file only after every item is ticked and the user confirms.
 
 ## Milestone 1: skeleton
 
-- [ ] `git init`, `.gitignore` (`.venv/`, caches)
+- [x] `git init`, `.gitignore` (`.venv/`, caches)
 - [ ] `requirements-dev.txt` with pinned versions; create `.venv` and install
 - [ ] Folders, empty page, one smoke test per test level, ruff and pytest settings
 - [ ] CI workflow: venv, lint, tests (spec check is added to CI in the last milestone)
@@ -37,7 +37,7 @@ Delete this file only after every item is ticked and the user confirms.
 
 ## Milestone 2: data update (DATA-002, DATA-003, DATA-004, DATA-005)
 
-- [ ] Read StatCounter's terms on automated downloads
+- [x] Read StatCounter's terms on automated downloads (2026-12-31: FAQ, About and legal pages state no rule on automated downloads or rate limits; robots.txt is 404; reuse is CC BY-SA 3.0 with credit; FAQ says monthly data is available from the 2nd)
 - [ ] Save small source samples; write failing tests
 - [ ] `scripts/update_data.py`
 - [ ] Run once against the real sources and compare figures with the websites
