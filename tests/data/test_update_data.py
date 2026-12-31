@@ -220,3 +220,18 @@ def test_DATA_005_retries_a_passing_error(tmp_path):
 def test_DATA_005_exit_codes_differ():
     assert len({ud.UPDATED, ud.PARTLY_UPDATED, ud.NOTHING_UPDATED}) == 3
     assert ud.UPDATED == 0
+
+
+@pytest.mark.parametrize(
+    ("label", "api"),
+    [("8.1 Oreo", 27), ("9.0 Pie", 28), ("10.0", 29), ("12.1", 32), ("12.3", 31), ("4.4 KitKat", 19)],
+)
+def test_SDK_001_version_labels_map_to_api_levels(label, api):
+    assert ud.api_level(label) == api
+
+
+def test_SDK_004_other_and_unknown_versions_are_kept_apart():
+    rows = [("16.0", 90.0), ("18.0", 4.0), ("26.1", 3.0), ("Other", 3.0)]
+    versions, other = ud.versions_from(rows)
+    assert versions == [{"version": "16", "api": 36, "share": 90.0}]
+    assert other == 10.0
