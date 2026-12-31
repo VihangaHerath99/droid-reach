@@ -9,7 +9,7 @@ A free web dashboard that helps Android developers choose a `minSdk` and decide 
 Given a visitor opens the dashboard without choices in the link, when it loads, then it shows Worldwide phone figures.
 
 ### VIEW-002: Country choice
-Given the dashboard is open, when the visitor picks Worldwide or any country StatCounter offers, then the version and screen figures change to that choice.
+Given the dashboard is open, when the visitor picks Worldwide or one of these 20 countries, then the version and screen figures change to that choice: Brazil, China, France, Germany, India, Indonesia, Iran, Italy, Japan, Mexico, Philippines, Russia, South Korea, Spain, Sri Lanka, Thailand, Turkey, United Kingdom, United States, Vietnam.
 
 ### VIEW-003: Phone or tablet
 Given the dashboard is open, when the visitor switches between phone and tablet, then the StatCounter figures change to that device type.

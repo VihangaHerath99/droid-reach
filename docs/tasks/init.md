@@ -13,19 +13,51 @@ Delete this file only after every item is ticked and the user confirms.
 - Global version share and API features: https://dl.google.com/android/studio/metadata/distributions.json (irregular updates, no reuse terms found)
 - Country version share and screen resolution: StatCounter CSV (monthly, web traffic, CC BY-SA 3.0, credit and link required)
 - Show sources separately, never averaged; every chart shows source and "last updated"
-- A failed or changed source keeps the last good data and makes the job fail
+- A failed or changed source keeps its last good data and marks the job failed; the other source still updates
 - No trustworthy hardware (RAM) usage data was found
 - No keys, private data or employer data in the repository
 
 ## Spec and setup
 
 - [x] Interview: users, core flows, data, offline behavior, target devices, out of scope
-- [ ] Draft `docs/spec/requirements.md` and get approval
-- [ ] Ask about technical constraints, draft `docs/spec/technical-design.md` and get approval
-- [ ] Draft `docs/spec/test-spec.md` and get approval
-- [ ] Copy `scripts/check_spec_ids.py`
-- [ ] Add spec rules to `AGENTS.md`; import it from `CLAUDE.md`
-- [ ] Add the build plan here, by milestone, and get approval
+- [x] Draft `docs/spec/requirements.md` and get approval
+- [x] Ask about technical constraints, draft `docs/spec/technical-design.md` and get approval
+- [x] Draft `docs/spec/test-spec.md` and get approval
+- [x] Copy `scripts/check_spec_ids.py` and extend it for Python and JavaScript
+- [x] Add spec rules to `AGENTS.md`; import it from `CLAUDE.md`
+- [x] Add the build plan here, by milestone, and get approval
+
+## Milestone 1: skeleton
+
+- [ ] `git init`, `.gitignore` (`.venv/`, caches)
+- [ ] `requirements-dev.txt` with pinned versions; create `.venv` and install
+- [ ] Folders, empty page, one smoke test per test level, ruff and pytest settings
+- [ ] CI workflow: venv, lint, tests (spec check is added to CI in the last milestone)
+- [ ] README with setup and verify commands
+
+## Milestone 2: data update (DATA-002, DATA-003, DATA-004, DATA-005)
+
+- [ ] Read StatCounter's terms on automated downloads
+- [ ] Save small source samples; write failing tests
+- [ ] `scripts/update_data.py`
+- [ ] Run once against the real sources and compare figures with the websites
+
+## Milestone 3: view and coverage logic (VIEW-004, VIEW-005, SDK-001, SDK-004)
+
+- [ ] Failing tests, then `state.js` and `coverage.js`
+
+## Milestone 4: page (VIEW-001, VIEW-002, VIEW-003, SDK-002, SDK-003, SDK-005, SCR-001, SCR-002, DATA-001, UI-001)
+
+- [ ] Failing browser tests
+- [ ] `index.html`, `render.js`, `style.css`
+- [ ] Browser tests for the IDs from milestones 2 and 3 that also list UI
+
+## Milestone 5: publishing
+
+- [ ] `update.yml`: monthly and manual update, commit, deploy to Pages
+- [ ] Add the spec check to CI
+- [ ] User creates the GitHub repository and enables Pages; push only when asked
+- [ ] Manual checks from the test spec
 
 ## Final checks
 
