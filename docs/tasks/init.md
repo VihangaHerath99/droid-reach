@@ -32,7 +32,7 @@ Delete this file only after every item is ticked and the user confirms.
 - [x] `git init`, `.gitignore` (`.venv/`, caches)
 - [x] `requirements-dev.txt` with pinned versions; create `.venv` and install
 - [x] Folders, empty page, one smoke test per test level, ruff and pytest settings
-- [ ] CI workflow: venv, lint, tests (spec check is added to CI in the last milestone)
+- [x] CI workflow: venv, lint, tests (spec check is added to CI in the last milestone)
 - [ ] README with setup and verify commands
 
 ## Milestone 2: data update (DATA-002, DATA-003, DATA-004, DATA-005)
