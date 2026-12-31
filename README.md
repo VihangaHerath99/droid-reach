@@ -15,7 +15,7 @@ Python packages go only into `.venv/`. No browser is downloaded locally; without
 ## Verify
 
     .venv/bin/ruff check . && .venv/bin/pytest && node --test tests/js/
-    python3 scripts/check_spec_ids.py   # fails until every requirement is built
+    python3 scripts/check_spec_ids.py
 
 ## Run locally
 
@@ -34,3 +34,13 @@ Requirements, design and test spec are in `docs/spec/`; open work is in `docs/ta
   (versions grouped by API level) and shared under the same licence.
 - Global version data: Google's
   [distribution file](https://dl.google.com/android/studio/metadata/distributions.json).
+
+## Publishing
+
+`.github/workflows/update.yml` updates the data on the 5th of each month (or on demand from the Actions tab),
+commits it and deploys `site/` to GitHub Pages. A push to `main` only tests and deploys.
+In the repository settings, set **Pages > Source** to **GitHub Actions**.
+
+If a run fails, the last published figures stay. If only one source failed, the other is still published
+and the run is marked failed. GitHub may disable the schedule after 60 days without repository activity;
+re-enable it on the Actions tab.
