@@ -44,6 +44,10 @@ def snapshot(data_dir):
     return {p.relative_to(data_dir).as_posix(): p.read_bytes() for p in data_dir.rglob("*") if p.is_file()}
 
 
+def empty_response(url):
+    return sample("empty_screens.csv" if "statType_hidden=resolution" in url else "empty.csv")
+
+
 def is_google(url):
     return url == ud.GOOGLE_URL
 
@@ -80,7 +84,7 @@ def test_DATA_002_accepts_statcounter_month_names(label):
 
 def test_DATA_003_empty_response_is_stored_as_no_data(tmp_path):
     def change(url, body):
-        return sample("empty.csv") if "region_hidden=LK" in url and "device=Tablet" in url else body
+        return empty_response(url) if "region_hidden=LK" in url and "device=Tablet" in url else body
 
     assert run(tmp_path, FakeSources(change)) == ud.UPDATED
     tablet = read(tmp_path / "sc" / "LK.json")["tablet"]
@@ -167,7 +171,7 @@ def test_DATA_005_failure_on_the_last_request_keeps_all_statcounter_files(tmp_pa
 
 def test_DATA_005_empty_worldwide_data_is_a_failure(tmp_path):
     def change(url, body):
-        return sample("empty.csv") if "region_hidden=ww" in url else body
+        return empty_response(url) if "region_hidden=ww" in url else body
 
     assert run(tmp_path, FakeSources(change)) == ud.PARTLY_UPDATED
     assert not (tmp_path / "sc").exists()

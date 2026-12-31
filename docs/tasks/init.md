@@ -39,7 +39,7 @@ Delete this file only after every item is ticked and the user confirms.
 
 - [x] Read StatCounter's terms on automated downloads (2026-12-31: FAQ, About and legal pages state no rule on automated downloads or rate limits; robots.txt is 404; reuse is CC BY-SA 3.0 with credit; FAQ says monthly data is available from the 2nd)
 - [x] Save small source samples; write failing tests
-- [ ] `scripts/update_data.py`
+- [x] `scripts/update_data.py`
 - [ ] Run once against the real sources and compare figures with the websites
 
 ## Milestone 3: view and coverage logic (VIEW-004, VIEW-005, SDK-001, SDK-004)
