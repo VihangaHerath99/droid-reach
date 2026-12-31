@@ -1,0 +1,5 @@
+Samples saved on 2026-12-31 for tests.
+
+- `*.csv`: [StatCounter Global Stats](https://gs.statcounter.com/), Worldwide mobile, November 2026,
+  [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). `empty.csv` is its response with no data.
+- `google.json`: <https://dl.google.com/android/studio/metadata/distributions.json>
