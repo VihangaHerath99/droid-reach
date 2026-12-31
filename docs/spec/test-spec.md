@@ -35,7 +35,7 @@ Status is empty, `manual` or `pending`.
 | SDK-004 | Unit, UI | "Other" and an unknown new version are not covered and their size is shown | |
 | SDK-005 | UI | each version listed with API level and share, per source | |
 | SCR-001 | UI, Unit | most common first with shares; changes with country and device | |
-| SCR-002 | UI | the browser-size note is visible with the screen list | |
+| SCR-002 | UI, Unit | the browser-size note and the unlisted share are visible with the screen list | |
 | DATA-001 | UI | every figure has source name, working link address and period; StatCounter licence credited | |
 | DATA-002 | Unit | run mid-month and in January picks the previous full month (and year) | |
 | DATA-003 | Unit, UI | valid empty response is stored as no data; page says so for that selection, not zero or other figures | |

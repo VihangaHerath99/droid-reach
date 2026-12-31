@@ -29,12 +29,14 @@
                             "versions": [{ "version": "16", "api": 36, "share": 25.4 }] }
     data/sc/<code>.json   { "period": "2026-11",
                             "phone":  { "versions": [...], "other": 0.1,
-                                        "screens": [{ "size": "360x800", "share": 12.3 }] },
+                                        "screens": [{ "size": "360x800", "share": 12.3 }],
+                                        "screensOther": 37.05 },
                             "tablet": { ... } }
 
 - Shares are percentages. Worldwide is region code `ww`.
 - `null` for `versions` or `screens` means the source has no data.
 - A StatCounter version with no known API level goes into `other`.
+- `screensOther` is the screen share StatCounter does not list by size.
 - Google's date comes from its "Last updated" text.
 
 ## Libraries

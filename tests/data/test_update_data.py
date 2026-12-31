@@ -88,7 +88,7 @@ def test_DATA_003_empty_response_is_stored_as_no_data(tmp_path):
 
     assert run(tmp_path, FakeSources(change)) == ud.UPDATED
     tablet = read(tmp_path / "sc" / "LK.json")["tablet"]
-    assert tablet == {"versions": None, "other": None, "screens": None}
+    assert tablet == {"versions": None, "other": None, "screens": None, "screensOther": None}
     assert read(tmp_path / "sc" / "LK.json")["phone"]["versions"]
 
 
@@ -109,6 +109,11 @@ def test_DATA_004_writes_the_published_data(tmp_path):
     assert phone["other"] == 0.06  # "Other" and 26.1, which is not an Android release
     assert phone["screens"][0] == {"size": "414x896", "share": 12.3}
     assert all(s["size"] != "Other" for s in phone["screens"])
+
+
+def test_SCR_002_unlisted_screen_share_is_stored(tmp_path):
+    run(tmp_path, FakeSources())
+    assert read(tmp_path / "sc" / "ww.json")["phone"]["screensOther"] == 37.05
 
     google = read(tmp_path / "google.json")
     assert google["updated"] == "2026-10-01"

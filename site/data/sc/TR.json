@@ -170,7 +170,8 @@
     "size": "394x853",
     "share": 0.2
    }
-  ]
+  ],
+  "screensOther": 81.56
  },
  "tablet": {
   "versions": [
@@ -352,6 +353,7 @@
     "size": "1180x688",
     "share": 1.14
    }
-  ]
+  ],
+  "screensOther": 34.46
  }
 }

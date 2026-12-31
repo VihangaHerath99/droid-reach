@@ -111,7 +111,10 @@ def versions_from(rows):
 
 def screens_from(rows):
     screens = [{"size": size, "share": share} for size, share in rows if re.fullmatch(r"\d+x\d+", size)]
-    return sorted(screens, key=lambda s: s["share"], reverse=True) or None
+    if not screens:
+        return None, None
+    other = sum(share for size, share in rows if not re.fullmatch(r"\d+x\d+", size))
+    return sorted(screens, key=lambda s: s["share"], reverse=True), round(other, 2)
 
 
 def statcounter_url(region, device, stat, month):
@@ -135,10 +138,10 @@ def statcounter_files(month, fetch, pause):
                 return parse_csv(fetch_with_retries(url, fetch, pause), label, month)
 
             versions, other = versions_from(get("android_version", "Android Version"))
-            screens = screens_from(get("resolution", "Screen Resolution"))
+            screens, screens_other = screens_from(get("resolution", "Screen Resolution"))
             if code == "ww" and (versions is None or screens is None):
                 raise ValueError(f"no Worldwide {device} data")
-            region[device] = {"versions": versions, "other": other, "screens": screens}
+            region[device] = {"versions": versions, "other": other, "screens": screens, "screensOther": screens_other}
         files[f"sc/{code}.json"] = region
         print(f"StatCounter: {country} done", flush=True)
     return files

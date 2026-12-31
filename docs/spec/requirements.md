@@ -43,7 +43,7 @@ Given figures are shown, when the visitor views the versions, then each Android 
 Given a country and device type, when the visitor views screen sizes, then the most common resolutions are listed with their share.
 
 ### SCR-002: Meaning of the sizes
-Given screen sizes are shown, when the visitor reads them, then the page states that they are sizes reported by browsers, not physical pixels.
+Given screen sizes are shown, when the visitor reads them, then the page states that they are sizes reported by browsers, not physical pixels, and shows the share not listed individually.
 
 ## Data and trust
 
