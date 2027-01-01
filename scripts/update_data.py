@@ -23,7 +23,7 @@ STATCOUNTER_URL = "https://gs.statcounter.com/chart.php"
 DATA_DIR = Path(__file__).resolve().parents[1] / "site" / "data"
 PAUSE, ATTEMPTS = 2, 3
 
-# Worldwide and the countries of VIEW-002.
+# The regions the page offers: Worldwide and 20 countries.
 REGIONS = [
     ("ww", "Worldwide"), ("BR", "Brazil"), ("CN", "China"), ("FR", "France"), ("DE", "Germany"), ("IN", "India"),
     ("ID", "Indonesia"), ("IR", "Iran"), ("IT", "Italy"), ("JP", "Japan"), ("MX", "Mexico"), ("PH", "Philippines"),

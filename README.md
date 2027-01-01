@@ -1,46 +1,71 @@
 # Droid Reach
 
-Android version share and screen sizes, worldwide and by country, to help choose a `minSdk`.
+Which `minSdk` should your app use? Droid Reach shows Android version share and common screen sizes, worldwide and
+by country, so you can decide which devices to target.
 
-## Setup
+**Open the dashboard: <https://vihangaherath99.github.io/droid-reach/>**
 
-Needs Python 3.12, Node 20 and, for the browser tests, Brave.
+![The dashboard showing how many devices a minSdk of 29 covers](images/dashboard.png)
+
+## Features
+
+- See the share of devices your `minSdk` reaches (API 21 to 37)
+- Compare two sources side by side
+- Choose Worldwide or one of 20 countries, including Sri Lanka, India and the United States
+- Switch between phone and tablet figures
+- Browse the Android version breakdown and common screen sizes
+- Share a view: your choices are kept in the page link
+
+## How to read the figures
+
+The two sources measure different things, so their numbers differ. They are never averaged or combined.
+
+| Source | What it measures | Coverage | Updated |
+|---|---|---|---|
+| [StatCounter Global Stats](https://gs.statcounter.com/) | Web page views | By country, phone or tablet | Monthly |
+| [Google's distribution file](https://dl.google.com/android/studio/metadata/distributions.json) | Active devices | Global only | Irregularly |
+
+Use them as a guide, not an exact count of your users. If your app is already published, the figures in Google Play
+Console describe your own audience better.
+
+## Limitations
+
+- Screen sizes are those reported by browsers, not physical pixels, and only the most common ones are listed.
+- Share that cannot be matched to an Android version is shown separately and never counted as covered.
+- There are no hardware figures (such as RAM) and no history charts.
+
+## Development
+
+A static site in plain HTML, CSS and JavaScript, with the data prepared by a Python script.
+
+    site/                    the dashboard and its data
+    scripts/update_data.py   downloads the data into site/data/
+    tests/                   Python, JavaScript and browser tests
+
+Needs Python 3.12 and Node 20.
 
     python3 -m venv .venv
     .venv/bin/pip install -r requirements-dev.txt
+    .venv/bin/playwright install chromium    # not needed if Brave is installed
 
-Python packages go only into `.venv/`. No browser is downloaded locally; without Brave, run
-`.venv/bin/playwright install chromium` only if your network policy allows it.
-
-## Verify
+Run the tests:
 
     .venv/bin/ruff check . && .venv/bin/pytest && node --test tests/js/
-    python3 scripts/check_spec_ids.py
 
-## Run locally
+Run the site at <http://127.0.0.1:8000>:
 
     python3 -m http.server --bind 127.0.0.1 --directory site 8000
 
-## Documents
+### Publishing
 
-Requirements, design and test spec are in `docs/spec/`; open work is in `docs/tasks/`.
+GitHub Actions updates the data on the 5th of each month, runs the tests and deploys `site/` to GitHub Pages.
+A push to `main` tests and deploys without downloading. If one source fails, its previous figures stay and the run
+is marked failed. GitHub may disable the schedule after 60 days without repository activity.
 
-## Data
+## Licence
 
-`python3 scripts/update_data.py` rewrites `site/data/`.
+The code is under the [MIT License](LICENSE). That does not cover the source data: StatCounter data and the files
+adapted from it stay under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), and Google's figures
+remain subject to Google's terms.
 
-- Country and screen data: [StatCounter Global Stats](https://gs.statcounter.com/),
-  [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The files in `site/data/sc/` are adapted from it
-  (versions grouped by API level) and shared under the same licence.
-- Global version data: Google's
-  [distribution file](https://dl.google.com/android/studio/metadata/distributions.json).
-
-## Publishing
-
-`.github/workflows/update.yml` updates the data on the 5th of each month (or on demand from the Actions tab),
-commits it and deploys `site/` to GitHub Pages. A push to `main` only tests and deploys.
-In the repository settings, set **Pages > Source** to **GitHub Actions**.
-
-If a run fails, the last published figures stay. If only one source failed, the other is still published
-and the run is marked failed. GitHub may disable the schedule after 60 days without repository activity;
-re-enable it on the Actions tab.
+This project is not affiliated with Google or StatCounter. Android is a trademark of Google LLC.
