@@ -1,4 +1,4 @@
-# Android Dashboard
+# Droid Reach
 
 Android version share and screen sizes, worldwide and by country, to help choose a `minSdk`.
 

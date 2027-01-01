@@ -47,7 +47,7 @@ def previous_month(today):
 
 
 def download(url):
-    request = urllib.request.Request(url, headers={"User-Agent": "android-dashboard-updater"})
+    request = urllib.request.Request(url, headers={"User-Agent": "droid-reach-updater"})
     with urllib.request.urlopen(request, timeout=60) as response:
         return response.read()
 
